@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "reel_matcha",
+	"version": "${version}",
+	"name": "Reel Matcha",
+	"description": "Dredge-style fishing minigame for Matcha Flavoured",
+	"authors": [
+		"ryleu"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"me.ryleu.reelmatcha.ReelMatcha"
+		]
+	},
+	"mixins": [
+		"reel_matcha.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

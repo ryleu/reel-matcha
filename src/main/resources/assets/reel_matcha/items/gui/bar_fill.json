@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "reel_matcha:item/gui/bar_fill"
+  }
+}

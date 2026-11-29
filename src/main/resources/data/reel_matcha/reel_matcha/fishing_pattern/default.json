@@ -1,0 +1,33 @@
+{
+  "priority": -1000,
+  "speed": 6,
+  "zones": [
+    {
+      "angle": 0,
+      "width": 20
+    },
+    {
+      "angle": 60,
+      "width": 20
+    },
+    {
+      "angle": 120,
+      "width": 20
+    },
+    {
+      "angle": 180,
+      "width": 20
+    },
+    {
+      "angle": 240,
+      "width": 20
+    },
+    {
+      "angle": 300,
+      "width": 20
+    }
+  ],
+  "hit_progress": 25,
+  "miss_penalty": 5,
+  "decay": 1.5
+}

@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft:mangrove_swamp",
+    "minecraft:swamp",
+    {
+      "id": "#minecraft:swamps",
+      "required": false
+    }
+  ]
+}

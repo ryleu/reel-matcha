@@ -1,0 +1,17 @@
+{
+  "biomes": [
+    "#reel_matcha:waters/saltwater_cold"
+  ],
+  "speed": 7.5,
+  "zones": [
+    {
+      "angle": 0,
+      "width": 60
+    },
+    {
+      "angle": 160,
+      "width": 30
+    }
+  ],
+  "zone_drift": -1.5
+}

@@ -1,0 +1,22 @@
+{
+  "priority": 10,
+  "biomes": [
+    "#reel_matcha:waters/caves"
+  ],
+  "speed": 7.5,
+  "zones": [
+    {
+      "angle": 0,
+      "width": 30
+    },
+    {
+      "angle": 120,
+      "width": 30
+    },
+    {
+      "angle": 240,
+      "width": 30
+    }
+  ],
+  "zone_drift": 1
+}

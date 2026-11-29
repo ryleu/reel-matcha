@@ -1,0 +1,10 @@
+{
+  "radius": 1,
+  "stock": 1,
+  "rich_stock": 1,
+  "rich_biomes": "reel_matcha:rich_waters",
+  "replenish_interval": 24000,
+  "replenish_chance": 0.3,
+  "rich_replenish_chance": 0.5,
+  "restock_certainty": 0.99
+}

@@ -1,0 +1,18 @@
+{
+  "priority": -1,
+  "biomes": [
+    "#reel_matcha:waters/saltwater_temperate"
+  ],
+  "speed": 9.5,
+  "zones": [
+    {
+      "angle": 0,
+      "width": 40
+    },
+    {
+      "angle": 180,
+      "width": 40
+    }
+  ],
+  "reverse_on_hit": true
+}

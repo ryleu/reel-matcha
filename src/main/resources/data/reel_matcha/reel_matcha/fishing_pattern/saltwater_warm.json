@@ -1,0 +1,22 @@
+{
+  "biomes": [
+    "#reel_matcha:waters/saltwater_warm"
+  ],
+  "speed": 10,
+  "zones": [
+    {
+      "angle": 0,
+      "width": 40
+    },
+    {
+      "angle": 120,
+      "width": 40
+    },
+    {
+      "angle": 240,
+      "width": 40
+    }
+  ],
+  "consume_zones": true,
+  "hit_progress": 20
+}

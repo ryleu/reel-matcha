@@ -1,0 +1,19 @@
+{
+  "priority": 10,
+  "biomes": [
+    "#reel_matcha:waters/sulfur_caves"
+  ],
+  "speed": 10,
+  "zones": [
+    {
+      "angle": 0,
+      "width": 30
+    },
+    {
+      "angle": 180,
+      "width": 30
+    }
+  ],
+  "speed_wobble": 0.7,
+  "wobble_period": 50
+}

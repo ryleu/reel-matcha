@@ -1,0 +1,14 @@
+{
+  "biomes": [
+    "#reel_matcha:waters/swamps"
+  ],
+  "speed": 7,
+  "zones": [
+    {
+      "angle": 0,
+      "width": 90
+    }
+  ],
+  "shuffle_on_hit": true,
+  "hit_progress": 20
+}

@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:warm_ocean",
+    {
+      "id": "#minecraft:saltwater_hot",
+      "required": false
+    }
+  ]
+}

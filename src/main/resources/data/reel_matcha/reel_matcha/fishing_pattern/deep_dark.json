@@ -1,0 +1,17 @@
+{
+  "priority": 10,
+  "biomes": [
+    "#reel_matcha:waters/deep_dark"
+  ],
+  "speed": 6,
+  "zones": [
+    {
+      "angle": 0,
+      "width": 30
+    }
+  ],
+  "shuffle_on_hit": true,
+  "hit_progress": 25,
+  "miss_penalty": 15,
+  "decay": 4
+}

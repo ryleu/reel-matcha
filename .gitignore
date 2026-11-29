@@ -1,0 +1,12 @@
+.gradle/
+build/
+out/
+classes/
+run/
+.idea/
+.vscode/
+bin/
+*.iml
+hs_err_*.log
+.direnv/
+result

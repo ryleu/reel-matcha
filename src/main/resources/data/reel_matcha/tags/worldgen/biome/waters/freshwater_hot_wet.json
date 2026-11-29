@@ -1,0 +1,11 @@
+{
+  "values": [
+    "minecraft:jungle",
+    "minecraft:sparse_jungle",
+    "minecraft:bamboo_jungle",
+    {
+      "id": "#minecraft:freshwater_hot_wet",
+      "required": false
+    }
+  ]
+}

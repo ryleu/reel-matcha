@@ -1,0 +1,56 @@
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version}"
+}
+
+base {
+	archivesName = 'reel-matcha'
+}
+
+repositories {
+	maven { url = 'https://maven.nucleoid.xyz' }
+}
+
+fabricApi {
+	configureTests {
+		createSourceSet = true
+		modId = 'reel_matcha_test'
+		enableClientGameTests = false
+		eula = true
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	implementation include("eu.pb4:polymer-common:${project.polymer_version}")
+	implementation include("eu.pb4:polymer-virtual-entity:${project.polymer_version}")
+	implementation include("eu.pb4:polymer-resource-pack:${project.polymer_version}")
+	implementation include("eu.pb4:polymer-autohost:${project.polymer_version}")
+}
+
+processResources {
+	def version = project.version
+	inputs.property "version", version
+
+	filesMatching("fabric.mod.json") {
+		expand "version": version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 25
+}
+
+java {
+	withSourcesJar()
+
+	sourceCompatibility = JavaVersion.VERSION_25
+	targetCompatibility = JavaVersion.VERSION_25
+}
+
+jar {
+	from("LICENSE")
+	from("THIRD_PARTY_NOTICES.md")
+}

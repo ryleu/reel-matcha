@@ -1,0 +1,20 @@
+{
+  "biomes": [
+    "#reel_matcha:waters/freshwater_temperate"
+  ],
+  "speed": 9,
+  "zones": [
+    {
+      "angle": 0,
+      "width": 40
+    },
+    {
+      "angle": 120,
+      "width": 40
+    },
+    {
+      "angle": 240,
+      "width": 40
+    }
+  ]
+}

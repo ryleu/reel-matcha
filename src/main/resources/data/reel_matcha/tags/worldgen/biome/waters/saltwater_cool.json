@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft:cold_ocean",
+    "minecraft:deep_cold_ocean",
+    {
+      "id": "#minecraft:saltwater_cool",
+      "required": false
+    }
+  ]
+}

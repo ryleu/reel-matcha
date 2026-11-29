@@ -1,0 +1,22 @@
+{
+  "biomes": [
+    "#reel_matcha:waters/saltwater_cool"
+  ],
+  "speed": 9,
+  "zones": [
+    {
+      "angle": 0,
+      "width": 40
+    },
+    {
+      "angle": 100,
+      "width": 30
+    },
+    {
+      "angle": 230,
+      "width": 40
+    }
+  ],
+  "speed_wobble": 0.45,
+  "wobble_period": 70
+}
